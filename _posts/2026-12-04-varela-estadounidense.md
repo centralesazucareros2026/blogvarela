@@ -3,8 +3,8 @@ title: "¿Por qué Varela nunca quiso ser estadounidense? No es lo que tú piens
 description: "¿Por qué Varela nunca quiso ser estadounidense? No es lo que tú piensas."
 categories: ["Pensamiento político"]
 youtube_id: ""
-# image: /assets/varela-estadounidense.webp
-# image_alt: "Por qué Varela nunca quiso ser estadounidense"
+image: /assets/varela-estadounidense.webp
+image_alt: "Por qué Varela nunca quiso ser estadounidense"
 ---
 
 Escribe aquí los cinco párrafos del ensayo, separados por líneas en blanco.
