@@ -1,10 +1,10 @@
 ---
-title: "¿Por qué Varela nunca quiso ser estadounidense? No es lo que tú piensas"
-description: "¿Por qué Varela nunca quiso ser estadounidense? No es lo que tú piensas."
+title: "¿Predijo Félix Varela las rivalidades entre los generales de las guerras de independencia en Cuba?"
+description: "¿Predijo Félix Varela las rivalidades entre los generales de las guerras de independencia en Cuba?"
 categories: ["Pensamiento político"]
 youtube_id: ""
-image: /assets/varela-estadounidense.webp
-image_alt: "Por qué Varela nunca quiso ser estadounidense"
+image: /assets/varela-predijo.webp
+image_alt: "Predijo Félix Varela"
 ---
 
 ¿Predijo Félix Varela las rivalidades entre los generales mambises?
