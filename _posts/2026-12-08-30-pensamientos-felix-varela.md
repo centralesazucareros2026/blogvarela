@@ -3,7 +3,7 @@ title: "Félix Varela: 30 pensamientos que siguen vigentes dos siglos después"
 description: "Descubre treinta pensamientos de Félix Varela en El Habanero, acompañados de análisis y consejos prácticos."
 categories: ["Pensamiento político"]
 youtube_id: ""
-image: ""
+image: /assets/images/tomoi.webp
 image_alt: "30 Pensamientos de Félix Varela en El Habanero"
 ---
 
