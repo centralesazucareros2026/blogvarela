@@ -3,7 +3,7 @@ title: "Libros únicos sobre Félix Varela: El Expositor Católico (1843–1844)
 description: "Descubre el legado religioso e intelectual de Félix Varela en El Expositor Católico (1843–1844)."
 categories: ["Libros"]
 youtube_id: ""
-image: ""
+image: /assets/images/expositor1843-1844.webp
 image_alt: "El Expositor Católico (1843–1844)"
 ---
 
